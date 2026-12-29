@@ -83,7 +83,7 @@
   <!-- ───────────── 한국어 ───────────── -->
   <section class="policy" id="ko" lang="ko">
     <h2>개인정보처리방침</h2>
-    <p class="date">시행일: 2026년 12월 7일</p>
+    <p class="date">시행일: 2026년 12월 29일</p>
 
     <h3>1. 이 방침이 다루는 앱</h3>
     <p>이 방침은 parkjp(이하 "개발자")가 만든 Android·iOS 게임 "주렁주렁 과일가게"(영어 이름 Fruitful, 이하 "앱")에서 개인정보를 어떻게 다루는지 설명합니다.</p>
@@ -96,7 +96,7 @@
       <li>iPhone에서 iCloud 백업을 켜 두었다면, iOS가 앱 데이터를 이용자 본인의 iCloud에 백업할 수 있습니다. 이 백업은 Apple이 처리하며 개발자는 볼 수 없습니다.</li>
     </ul>
 
-    <h3>3. 앱 사용 통계와 오류 기록(Google Firebase)</h3>
+    <h3>3. 앱 사용 통계, 오류 기록, 앱 설정 받기(Google Firebase)</h3>
     <p>게임의 오류를 고치고 더 재미있게 만들기 위해, 앱에 들어 있는 Google Firebase(Google Analytics for Firebase, Firebase Crashlytics)가 다음 정보를 모아 Google 서버로 보냅니다. 개발자는 이를 Firebase 화면에서 통계로 봅니다. 이름, 이메일, 전화번호처럼 이용자를 직접 알아볼 수 있는 정보는 모으지 않습니다.</p>
     <ul>
       <li>게임 이용 기록: 시작하고 끝낸 스테이지와 결과, 아이템 사용, 광고를 고른 자리와 끝까지 봤는지 여부, 미니게임 결과, 가게 단계 등</li>
@@ -105,6 +105,7 @@
       <li>식별자: 앱을 설치할 때마다 새로 만들어지는 무작위 앱 ID, 광고 ID(iPhone에서는 추적을 허용한 경우의 IDFA)</li>
       <li>IP 주소를 바탕으로 한 대략적인 위치(국가·도시 수준)</li>
     </ul>
+    <p>앱을 켤 때는 업데이트가 필요한지와 행사 기간을 확인하기 위해 Firebase 원격 설정(Remote Config)에서 최소 버전 번호와 행사 기간을 받아 옵니다. 이때 앱 설치 ID, 앱 버전, 운영체제와 언어 정보가 Google로 전송됩니다.</p>
     <p>사용 통계의 개별 기록은 최대 14개월, 오류 기록은 약 90일이 지나면 지워집니다.</p>
 
     <h3>4. 광고(Google AdMob)가 모으는 정보</h3>
@@ -132,14 +133,14 @@
       <tr><th>이전 목적</th><td>광고 제공, 광고 성과 측정, 부정 사용 방지</td></tr>
       <tr><th>보유 기간</th><td>Google 개인정보처리방침에서 정한 기간</td></tr>
     </table>
-    <p>국외 이전을 원하지 않으면 광고 보기를 선택하지 않으면 됩니다. 이 경우에도 게임은 할 수 있습니다.</p>
-    <p>위 3번의 정보는 앱 사용 분석과 오류 수정을 위해 다음과 같이 국외로 전송됩니다.</p>
+    <p>광고는 미리 받아 두므로, 광고를 보지 않아도 앱을 쓰는 동안 위 4번의 정보가 전송될 수 있습니다. 원하지 않으면 인터넷을 끄고 앱을 쓰면 됩니다. 이때 광고로 받는 보상은 쓸 수 없지만, 게임은 할 수 있습니다.</p>
+    <p>위 3번의 정보는 앱 사용 분석, 오류 수정, 업데이트와 행사 기간 확인을 위해 다음과 같이 국외로 전송됩니다.</p>
     <table>
       <tr><th>이전받는 자</th><td>Google LLC (개인정보 보호 담당: <a href="https://support.google.com/policies/contact/general_privacy_form">문의 양식</a>)</td></tr>
       <tr><th>이전되는 국가</th><td>미국 등 Google이 서버를 운영하는 국가</td></tr>
       <tr><th>이전 일시와 방법</th><td>앱을 쓰는 동안 인터넷을 통해 수시로 전송</td></tr>
       <tr><th>이전 항목</th><td>위 3번에 적은 정보</td></tr>
-      <tr><th>이전 목적</th><td>앱 사용 분석, 오류 찾기와 수정</td></tr>
+      <tr><th>이전 목적</th><td>앱 사용 분석, 오류 찾기와 수정, 업데이트와 행사 기간 확인</td></tr>
       <tr><th>보유 기간</th><td>사용 통계 최대 14개월, 오류 기록 약 90일</td></tr>
       <tr><th>거부 방법과 효과</th><td>사용 통계와 오류 기록은 앱 안에서 따로 끌 수 없습니다. 원하지 않으면 앱 사용을 멈추고 앱을 지우면 되며, 이후에는 더 보내지지 않습니다.</td></tr>
     </table>
@@ -183,7 +184,7 @@
   <!-- ───────────── English ───────────── -->
   <section class="policy" id="en" lang="en">
     <h2>Privacy Policy</h2>
-    <p class="date">Effective date: December 7, 2026</p>
+    <p class="date">Effective date: December 29, 2026</p>
 
     <h3>1. Scope</h3>
     <p>This policy explains how parkjp (the "developer") handles personal information in the Android and iOS game "Fruitful" (주렁주렁 과일가게 in Korean, the "app").</p>
@@ -196,7 +197,7 @@
       <li>If you have iCloud Backup turned on, iOS may back up the app's data to your own iCloud account. This backup is handled by Apple, and the developer cannot see it.</li>
     </ul>
 
-    <h3>3. Usage statistics and error reports (Google Firebase)</h3>
+    <h3>3. Usage statistics, error reports, and app settings (Google Firebase)</h3>
     <p>To fix errors and make the game more fun, Google Firebase (Google Analytics for Firebase and Firebase Crashlytics), which is built into the app, collects the following information and sends it to Google's servers. The developer sees it as statistics in Firebase. It does not collect information that directly identifies you, such as your name, email address, or phone number.</p>
     <ul>
       <li>Gameplay records: stages started and finished and their results, item use, which ad placements you chose and whether you watched to the end, minigame results, shop expansion stage, and so on</li>
@@ -205,8 +206,9 @@
       <li>Identifiers: a random app ID that is newly created each time the app is installed, and the advertising ID (on iPhone, the IDFA only if you allow tracking)</li>
       <li>Approximate location (country or city level) derived from your IP address</li>
     </ul>
+    <p>When you open the app, it gets a minimum version number and event dates from Firebase Remote Config to check whether an update is needed and which events are running. This sends the app installation ID, the app version, and operating system and language information to Google.</p>
     <p>Individual usage records are deleted after at most 14 months, and error reports after about 90 days.</p>
-    <p>This information is transferred to Google LLC in the United States and other countries where Google operates servers, over the internet, from time to time while you use the app, to analyze app usage and to find and fix errors, and it is kept for the periods above. Usage statistics and error reports cannot be turned off separately in the app. If you do not want this, stop using the app and uninstall it; nothing more will be sent after that.</p>
+    <p>This information is transferred to Google LLC in the United States and other countries where Google operates servers, over the internet, from time to time while you use the app, to analyze app usage, to find and fix errors, and to check for updates and events, and it is kept for the periods above. Usage statistics and error reports cannot be turned off separately in the app. If you do not want this, stop using the app and uninstall it; nothing more will be sent after that.</p>
 
     <h3>4. Information collected by ads (Google AdMob)</h3>
     <p>The app shows rewarded ads only when you choose to watch one (for example, to get hearts, coins, fruit, extra moves, or boosters). You can play the game without watching ads.</p>
@@ -222,7 +224,7 @@
       <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
       <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
     </ul>
-    <p>This information is transferred to Google LLC in the United States and other countries where Google operates servers, over the internet, when ads are loaded or shown. If you do not want this, simply do not choose to watch ads; you can still play the game.</p>
+    <p>This information is transferred to Google LLC in the United States and other countries where Google operates servers, over the internet, when ads are loaded or shown. Ads are loaded in advance, so this information may be sent while you use the app even if you do not watch any ads. If you do not want this, use the app without an internet connection; rewards from ads will not be available, but you can still play the game.</p>
 
     <h3>5. Your choices about personalized ads</h3>
     <ul>
@@ -258,7 +260,7 @@
   <!-- ───────────── 日本語 ───────────── -->
   <section class="policy" id="ja" lang="ja">
     <h2>プライバシーポリシー</h2>
-    <p class="date">施行日：2026年12月7日</p>
+    <p class="date">施行日：2026年12月29日</p>
 
     <h3>1. このポリシーの対象</h3>
     <p>このポリシーは、parkjp（以下「開発者」）が提供するAndroid・iOS向けゲーム「Fruitful」（韓国語名：주렁주렁 과일가게、以下「本アプリ」）での個人情報の取り扱いについて説明するものです。</p>
@@ -271,7 +273,7 @@
       <li>iPhoneでiCloudバックアップをオンにしている場合、iOSが本アプリのデータをご本人のiCloudにバックアップすることがあります。このバックアップはAppleが処理するもので、開発者は見ることができません。</li>
     </ul>
 
-    <h3>3. 利用統計とエラー記録（Google Firebase）</h3>
+    <h3>3. 利用統計、エラー記録、アプリ設定の受け取り（Google Firebase）</h3>
     <p>ゲームのエラーを直し、もっと楽しくするため、本アプリに組み込まれたGoogle Firebase（Google Analytics for Firebase、Firebase Crashlytics）が次の情報を収集し、Googleのサーバーに送信します。開発者はこれをFirebaseの画面で統計として確認します。氏名、メールアドレス、電話番号など、利用者を直接特定できる情報は収集しません。</p>
     <ul>
       <li>ゲームの利用記録：開始・終了したステージとその結果、アイテムの使用、選んだ広告の場所と最後まで見たかどうか、ミニゲームの結果、お店の拡張段階など</li>
@@ -280,8 +282,9 @@
       <li>識別子：アプリをインストールするたびに新しく作られるランダムなアプリID、広告ID（iPhoneでは、トラッキングを許可した場合のみIDFA）</li>
       <li>IPアドレスをもとにしたおおよその位置情報（国・都市レベル）</li>
     </ul>
+    <p>本アプリを起動するときは、アップデートが必要かどうかとイベントの期間を確認するため、Firebase Remote Configから最低バージョンの番号とイベントの期間を受け取ります。このとき、アプリのインストールID、アプリのバージョン、OSと言語の情報がGoogleに送信されます。</p>
     <p>利用統計の個々の記録は最長14か月、エラー記録は約90日を過ぎると削除されます。</p>
-    <p>これらの情報は、本アプリの利用中に随時、インターネットを通じて、米国などGoogleがサーバーを運営する国にあるGoogle LLCへ、アプリの利用分析とエラーの発見・修正のために送信され、上記の期間保存されます。利用統計とエラー記録は、本アプリの中で個別にオフにすることはできません。これを望まない場合は、本アプリの利用をやめてアンインストールしてください。その後は送信されません。</p>
+    <p>これらの情報は、本アプリの利用中に随時、インターネットを通じて、米国などGoogleがサーバーを運営する国にあるGoogle LLCへ、アプリの利用分析、エラーの発見・修正、アップデートとイベント期間の確認のために送信され、上記の期間保存されます。利用統計とエラー記録は、本アプリの中で個別にオフにすることはできません。これを望まない場合は、本アプリの利用をやめてアンインストールしてください。その後は送信されません。</p>
 
     <h3>4. 広告（Google AdMob）が収集する情報</h3>
     <p>本アプリは、利用者がご自身で選んだ場合にのみリワード広告を表示します（ハート・コイン・フルーツの獲得、手数の追加、ブースターなど）。広告を見なくてもゲームを遊ぶことができます。</p>
@@ -297,7 +300,7 @@
       <li><a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a></li>
       <li><a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleがパートナーのアプリから得た情報をどのように使用するか</a></li>
     </ul>
-    <p>これらの情報は、広告を読み込むときや表示するときに、インターネットを通じて、米国などGoogleがサーバーを運営する国にあるGoogle LLCへ送信されます。これを望まない場合は、広告を見ることを選ばなければ、そのままゲームを遊ぶことができます。</p>
+    <p>これらの情報は、広告を読み込むときや表示するときに、インターネットを通じて、米国などGoogleがサーバーを運営する国にあるGoogle LLCへ送信されます。広告はあらかじめ読み込まれるため、広告を見なくても、本アプリの利用中に送信されることがあります。これを望まない場合は、インターネットに接続せずに本アプリをご利用ください。広告で受け取る報酬は使えませんが、ゲームは遊ぶことができます。</p>
 
     <h3>5. パーソナライズ広告の選択</h3>
     <ul>
@@ -333,7 +336,7 @@
   <!-- ───────────── Español ───────────── -->
   <section class="policy" id="es" lang="es">
     <h2>Política de privacidad</h2>
-    <p class="date">Fecha de entrada en vigor: 7 de diciembre de 2026</p>
+    <p class="date">Fecha de entrada en vigor: 29 de diciembre de 2026</p>
 
     <h3>1. Alcance</h3>
     <p>Esta política explica cómo parkjp (el "desarrollador") trata la información personal en el juego para Android e iOS "Fruitful" (주렁주렁 과일가게 en coreano, la "aplicación").</p>
@@ -346,7 +349,7 @@
       <li>Si tiene activada la copia de seguridad de iCloud en su iPhone, iOS puede guardar una copia de los datos de la aplicación en su propia cuenta de iCloud. Apple gestiona esta copia y el desarrollador no puede verla.</li>
     </ul>
 
-    <h3>3. Estadísticas de uso e informes de errores (Google Firebase)</h3>
+    <h3>3. Estadísticas de uso, informes de errores y ajustes de la aplicación (Google Firebase)</h3>
     <p>Para corregir errores y hacer el juego más divertido, Google Firebase (Google Analytics for Firebase y Firebase Crashlytics), incluido en la aplicación, recopila la siguiente información y la envía a los servidores de Google. El desarrollador la ve como estadísticas en Firebase. No se recopila información que lo identifique directamente, como su nombre, correo electrónico o número de teléfono.</p>
     <ul>
       <li>Registro de juego: niveles iniciados y terminados y sus resultados, uso de objetos, en qué lugares eligió ver anuncios y si los vio hasta el final, resultados del minijuego, ampliaciones de la tienda, etc.</li>
@@ -355,8 +358,9 @@
       <li>Identificadores: un ID de aplicación aleatorio que se crea de nuevo cada vez que se instala la aplicación, y el ID de publicidad (en iPhone, el IDFA solo si permite el rastreo)</li>
       <li>La ubicación aproximada (a nivel de país o ciudad) que se deduce de su dirección IP</li>
     </ul>
+    <p>Al abrir la aplicación, esta obtiene un número de versión mínima y las fechas de los eventos de Firebase Remote Config para comprobar si hace falta actualizarla y qué eventos hay en curso. Para ello se envían a Google el ID de instalación de la aplicación, la versión de la aplicación y la información del sistema operativo y del idioma.</p>
     <p>Los registros individuales de uso se borran después de 14 meses como máximo, y los informes de errores después de unos 90 días.</p>
-    <p>Esta información se transfiere por internet a Google LLC, en Estados Unidos y otros países donde Google tiene servidores, de forma periódica mientras usa la aplicación, para analizar su uso y encontrar y corregir errores, y se guarda durante los plazos indicados. Las estadísticas de uso y los informes de errores no se pueden desactivar por separado en la aplicación. Si no lo desea, deje de usar la aplicación y desinstálela; a partir de entonces no se enviará nada más.</p>
+    <p>Esta información se transfiere por internet a Google LLC, en Estados Unidos y otros países donde Google tiene servidores, de forma periódica mientras usa la aplicación, para analizar su uso, encontrar y corregir errores y comprobar si hay actualizaciones y eventos, y se guarda durante los plazos indicados. Las estadísticas de uso y los informes de errores no se pueden desactivar por separado en la aplicación. Si no lo desea, deje de usar la aplicación y desinstálela; a partir de entonces no se enviará nada más.</p>
 
     <h3>4. Información que recopilan los anuncios (Google AdMob)</h3>
     <p>La aplicación muestra anuncios con recompensa solo cuando usted elige ver uno (por ejemplo, para obtener corazones, monedas, frutas, movimientos extra o potenciadores). Puede jugar sin ver anuncios.</p>
@@ -372,7 +376,7 @@
       <li><a href="https://policies.google.com/privacy?hl=es-419">Política de privacidad de Google</a></li>
       <li><a href="https://policies.google.com/technologies/partner-sites?hl=es-419">Cómo utiliza Google la información de las aplicaciones que usan sus servicios</a></li>
     </ul>
-    <p>Esta información se transfiere por internet a Google LLC, en Estados Unidos y otros países donde Google tiene servidores, cuando se cargan o se muestran anuncios. Si no lo desea, basta con no elegir ver anuncios; podrá seguir jugando.</p>
+    <p>Esta información se transfiere por internet a Google LLC, en Estados Unidos y otros países donde Google tiene servidores, cuando se cargan o se muestran anuncios. Los anuncios se cargan por adelantado, por lo que esta información puede enviarse mientras usa la aplicación aunque no vea ningún anuncio. Si no lo desea, use la aplicación sin conexión a internet; no tendrá las recompensas de los anuncios, pero podrá seguir jugando.</p>
 
     <h3>5. Sus opciones sobre los anuncios personalizados</h3>
     <ul>
